@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAIJA ATELIER — Contemporary Nigerian Fashion &amp; Couture</title>
+  <meta name="description" content="Contemporary Nigerian ready-to-wear, hand-dyed Adire, sculptural Ankara, woven Aso-Oke, and bespoke couture shipped across Nigeria and worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <!-- Ambient Soft Orbs for Glassmorphism Depth -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <span class="ambient-orb orb-1"></span>
+    <span class="ambient-orb orb-2"></span>
+    <span class="ambient-orb orb-3"></span>
+  </div>
+
+  <!-- Shared Glassmorphism Header -->
+  <header class="site-header glass-surface">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <a href="index.html" class="brand-logo" aria-label="Naija Atelier Home">
+        <span class="logo-circle">N</span>
+        <span class="brand-wordmark">NAIJA<span>ATELIER</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="currency-wrap">
+          <label for="currencySelect" class="sr-only">Select currency</label>
+          <select id="currencySelect" class="currency-select" aria-label="Currency">
+            <option value="NGN" selected>NGN ₦</option>
+            <option value="USD">USD $</option>
+            <option value="GBP">GBP £</option>
+          </select>
+        </div>
+
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search catalog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="accountBtn" aria-label="Saved looks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+          <span class="badge-dot" id="wishlistBadge" hidden>0</span>
+        </button>
+
+        <a href="cart.html" class="icon-btn" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="badge-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="mobile-nav glass-surface" id="mobileNav" hidden>
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+      <a href="products.html" class="mobile-nav-link">Products</a>
+      <a href="about.html" class="mobile-nav-link">About</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      <div class="mobile-currency-row">
+        <span>Currency:</span>
+        <div class="mobile-currency-pills" id="mobileCurrencyPills">
+          <button type="button" class="pill-btn active" data-currency="NGN">NGN ₦</button>
+          <button type="button" class="pill-btn" data-currency="USD">USD $</button>
+          <button type="button" class="pill-btn" data-currency="GBP">GBP £</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (Wireframe: Featured Showcase + Shop Now + 3 Stacked Right Thumbnails) -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-shell glass-surface">
+          <div class="hero-main">
+            <div class="hero-visual">
+              <div class="hero-image-frame">
+                <img id="heroMainImg" src="assets/images/hero-ankara.jpg" alt="Sculptural Ankara couture midi dress in pink and gold" />
+                <span class="hero-fabric-tag glass-pill" id="heroTag">NEW SEASON · ANKARA COUTURE</span>
+              </div>
+            </div>
+
+            <div class="hero-copy">
+              <p class="eyebrow">LAGOS TO THE WORLD · SS26</p>
+              <h1 id="heroTitle">Vibrant Nigerian Heritage, Sculpted for Now.</h1>
+              <p class="hero-desc" id="heroDesc">
+                Handcrafted Ankara silhouettes, artisan Adire silks, and modern woven Aso-Oke designed in Lagos with seamless local &amp; global delivery.
+              </p>
+              <div class="hero-meta-row">
+                <span class="meta-chip glass-pill">Paystack &amp; Flutterwave</span>
+                <span class="meta-chip glass-pill">DHL Worldwide</span>
+                <span class="meta-chip glass-pill">Custom Bespoke Fit</span>
+              </div>
+              <div class="hero-cta-wrap">
+                <a href="products.html" class="btn btn-primary btn-pill hero-shop-btn">Shop Now</a>
+                <a href="about.html#bespoke" class="btn btn-glass btn-pill">Book Bespoke</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-rail" aria-label="Featured lookbook previews">
+            <button type="button" class="thumb-btn active" data-slide="0" aria-label="View Ankara Couture look">
+              <img src="assets/images/hero-ankara.jpg" alt="Ankara Couture look" />
+              <span class="thumb-label">Ankara</span>
+            </button>
+            <button type="button" class="thumb-btn" data-slide="1" aria-label="View Adire Silk look">
+              <img src="assets/images/adire-kaftan.jpg" alt="Adire Silk Kaftan look" />
+              <span class="thumb-label">Adire</span>
+            </button>
+            <button type="button" class="thumb-btn" data-slide="2" aria-label="View Aso-Oke Heritage look">
+              <img src="assets/images/asooke-set.jpg" alt="Aso-Oke Two-Piece look" />
+              <span class="thumb-label">Aso-Oke</span>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COLLECTION (4 White Cards Desktop / 2 Mobile + View All Pill) -->
+    <section class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">CURATED PIECES</p>
+            <h2 class="section-title">Featured Collection</h2>
+          </div>
+          <a href="products.html" class="btn btn-soft btn-pill">Browse Full Catalog →</a>
+        </div>
+
+        <div class="product-grid" id="featuredProductGrid" aria-live="polite">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <div class="view-all-wrap">
+          <a href="products.html" class="btn btn-primary btn-pill view-all-btn">View all</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND HIGHLIGHTS -->
+    <section class="pillars-section" aria-label="Why shop Naija Atelier">
+      <div class="container">
+        <div class="pillars-grid">
+          <article class="card pillar-card">
+            <span class="pillar-icon" aria-hidden="true">✦</span>
+            <h3>Authentic Artisans</h3>
+            <p>Hand-dyed Abeokuta Adire, woven Aso-Oke, and ethically tailored contemporary Ankara.</p>
+          </article>
+          <article class="card pillar-card">
+            <span class="pillar-icon" aria-hidden="true">◈</span>
+            <h3>Bespoke Measurements</h3>
+            <p>Order standard UK/US/NG sizes or submit your exact measurements for a tailored finish.</p>
+          </article>
+          <article class="card pillar-card">
+            <span class="pillar-icon" aria-hidden="true">⚡</span>
+            <h3>Paystack &amp; Global Cards</h3>
+            <p>Instant Naira transfers, Paystack, Flutterwave, and multi-currency checkout in USD &amp; GBP.</p>
+          </article>
+          <article class="card pillar-card">
+            <span class="pillar-icon" aria-hidden="true">✈</span>
+            <h3>Local &amp; DHL Express</h3>
+            <p>Same-day Lagos dispatch, 2–3 day nationwide delivery, and 4–6 day DHL global shipping.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED GLASSMORPHISM FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-glass glass-surface">
+        <div class="footer-top">
+          <div class="newsletter-block">
+            <label for="newsletterEmail" class="newsletter-label">Join the Atelier List — Get 10% off with code <strong>NAIJA10</strong></label>
+            <form id="newsletterForm" class="newsletter-form">
+              <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+              <button type="submit" class="btn btn-primary btn-pill">Subscribe</button>
+            </form>
+          </div>
+          <div class="follow-shop-block">
+            <button type="button" class="btn btn-primary btn-pill follow-shop-btn" id="followShopBtn">♥ Follow on Shop</button>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-brand">
+            <span class="logo-circle small">N</span>
+            <span>© 2026 Naija Atelier. Crafted in Lagos, worn globally.</span>
+          </div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SHARED SEARCH OVERLAY -->
+  <div class="modal-backdrop" id="searchModal" hidden aria-modal="true" role="dialog" aria-label="Search products">
+    <div class="search-panel glass-surface">
+      <div class="search-input-row">
+        <input type="search" id="searchInput" placeholder="Search Ankara, Adire, Aso-Oke, Kaftan, Bag..." autocomplete="off" />
+        <button type="button" class="icon-btn" id="closeSearchBtn" aria-label="Close search">✕</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- SHARED SAVED LOOKS / WISHLIST MODAL -->
+  <div class="modal-backdrop" id="accountModal" hidden aria-modal="true" role="dialog" aria-label="Saved items">
+    <div class="card account-card">
+      <button type="button" class="icon-btn modal-close-btn" id="closeAccountBtn" aria-label="Close saved looks">✕</button>
+      <h3>Your Saved Looks</h3>
+      <p class="checkout-sub">Pieces you hearted while browsing Naija Atelier.</p>
+      <div class="wishlist-list" id="wishlistList"></div>
+    </div>
+  </div>
+
+  <div class="toast glass-surface" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
